@@ -6,11 +6,11 @@ I've opened this GitHub account **11** years ago.
 
 [//]: # (Since then:)
 
-[//]: # (I've pushed **3507** commits,)
+[//]: # (I've pushed **3516** commits,)
 
 [//]: # (Opened **62** issues,)
 
-[//]: # (Submitted **1374** pull requests,)
+[//]: # (Submitted **1380** pull requests,)
 
 [//]: # (Reviewed **90**!)
 
@@ -65,7 +65,7 @@ I've opened this GitHub account **11** years ago.
 
 [//]: # ()
 
-[//]: # (![Other]&#40;https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23ededed&message=Other%EF%B8%B10.3%25&#41;)
+[//]: # (![Other]&#40;https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23ededed&message=Other%EF%B8%B10.4%25&#41;)
 
 [//]: # ()
 
