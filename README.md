@@ -6,13 +6,13 @@ I've opened this GitHub account **11** years ago.
 
 [//]: # (Since then:)
 
-[//]: # (I've pushed **3548** commits,)
+[//]: # (I've pushed **3568** commits,)
 
 [//]: # (Opened **62** issues,)
 
-[//]: # (Submitted **1387** pull requests,)
+[//]: # (Submitted **1390** pull requests,)
 
-[//]: # (Reviewed **90**!)
+[//]: # (Reviewed **93**!)
 
 [//]: # (So far I've received **5** stars ⭐.)
 
